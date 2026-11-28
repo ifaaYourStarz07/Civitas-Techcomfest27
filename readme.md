@@ -64,9 +64,9 @@ Mesin kata kunci menentukan kategori, instansi, skor urgensi, dan prioritas, **l
 >
 > | Kategori | Instansi | Skor | Prioritas | SLA |
 > | --- | --- | :---: | :---: | :---: |
-> | Listrik | PLN | 6 | **Tinggi** | 24 jam |
+> | Listrik | PLN | 9 | **Darurat** | 4 jam |
 >
-> *Terdeteksi kata kunci: `kabel putus`, `listrik`, `anak-anak`*
+> *Terdeteksi kata kunci: `listrik`, `kabel`, `kabel putus`, `menjuntai`, `anak-anak`*
 
 ### 3. SLA Countdown publik
 Setiap tiket punya tenggat sesuai prioritas, dan hitung mundurnya terbuka untuk umum.
@@ -123,7 +123,7 @@ Berpindah peran Warga, Petugas, atau Admin tanpa registrasi, dengan data simulas
 ```mermaid
 flowchart TD
     A["Warga membuat laporan"] --> B["Smart Triage<br/>kategori, instansi, urgensi"]
-    B --> C{"Ada laporan serupa?"}
+    B --> C{"Ada laporan serupa?<br/>(opsional)"}
     C -- Ya --> D["Dukung laporan yang ada"]
     C -- Tidak --> E["Tiket terbit + kode pelacakan<br/>SLA mulai berjalan"]
     D --> E
