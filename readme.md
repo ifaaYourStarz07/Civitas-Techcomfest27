@@ -245,7 +245,7 @@ Untuk database, buka SQL Editor di Supabase lalu jalankan isi `supabase/schema.s
 
 ### Tim
 
-**Alif** &nbsp;·&nbsp; **Tifa**
+**Alif** &nbsp;·&nbsp; **Tifa** &nbsp;·&nbsp; **Kaisa**
 
 Dibuat untuk **Techcomfest 2027**, Web Application Competition<br>
 *Champions of the Deep: Pioneer of Ultimate Tech Core*
